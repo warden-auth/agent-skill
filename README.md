@@ -18,7 +18,31 @@ One command, for every project on your computer:
 npx skills add warden-auth/agent-skill -g
 ```
 
-It asks which agents to install it for (Claude Code, Cursor, Codex and many more). Leave out `-g` to install it in the current project only. Update later with `npx skills update`.
+It asks which agents to install it for. Leave out `-g` to install it in the current project only. Update later with `npx skills update`.
+
+**If your agent doesn't see the skill afterwards**, it wasn't ticked in that list. Name it directly:
+
+| Agent | Command |
+|---|---|
+| Claude Code | `npx skills add warden-auth/agent-skill -g -a claude-code` |
+| Cursor | `npx skills add warden-auth/agent-skill -g -a cursor` |
+| GitHub Copilot | `npx skills add warden-auth/agent-skill -g -a github-copilot` |
+| Codex | `npx skills add warden-auth/agent-skill -g -a codex` |
+| Gemini CLI | `npx skills add warden-auth/agent-skill -g -a gemini-cli` |
+| Windsurf | `npx skills add warden-auth/agent-skill -g -a windsurf` |
+| Cline | `npx skills add warden-auth/agent-skill -g -a cline` |
+| Roo Code | `npx skills add warden-auth/agent-skill -g -a roo` |
+| OpenCode | `npx skills add warden-auth/agent-skill -g -a opencode` |
+| Kiro CLI | `npx skills add warden-auth/agent-skill -g -a kiro-cli` |
+| Amp | `npx skills add warden-auth/agent-skill -g -a amp` |
+| Continue | `npx skills add warden-auth/agent-skill -g -a continue` |
+| Goose | `npx skills add warden-auth/agent-skill -g -a goose` |
+| Junie | `npx skills add warden-auth/agent-skill -g -a junie` |
+| Trae | `npx skills add warden-auth/agent-skill -g -a trae` |
+| Antigravity | `npx skills add warden-auth/agent-skill -g -a antigravity` |
+| Zed | `npx skills add warden-auth/agent-skill -g -a zed` |
+
+For several at once, list them: `-a claude-code cursor`. Start a new session in your agent afterwards: most load skills when they start.
 
 Or install it by hand:
 
