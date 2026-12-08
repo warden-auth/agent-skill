@@ -12,6 +12,16 @@ It will ask for your application ID and public key (Warden dashboard → your ap
 
 ## Install
 
+One command, for every project on your computer:
+
+```sh
+npx skills add warden-auth/agent-skill -g
+```
+
+It asks which agents to install it for (Claude Code, Cursor, Codex and many more). Leave out `-g` to install it in the current project only. Update later with `npx skills update`.
+
+Or install it by hand:
+
 ### Claude Code
 
 Skills live in a `skills` folder. For every project on your computer:
